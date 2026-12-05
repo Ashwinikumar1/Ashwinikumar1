@@ -66,8 +66,6 @@ Four posts on the Google Cloud Blog, each with code:
 |---|---|
 | [A2A-MCP-ADK-Integration](https://github.com/Ashwinikumar1/A2A-MCP-ADK-Integration) | An ADK agent with Firecrawl MCP tools exposed over A2A, plus an orchestrator that discovers and calls remote agents. |
 | [google-adk-workflows](https://github.com/Ashwinikumar1/google-adk-workflows) · [leadGenerationAgentADK](https://github.com/Ashwinikumar1/leadGenerationAgentADK) | Sequential, parallel, dispatcher and self-critic patterns, and a hierarchical research agent. Co-authored with Neeraj Agrawal. |
-| [cymbal-navigation-agent](https://github.com/Ashwinikumar1/cymbal-navigation-agent) | Travel and event planner on Maps Places/Directions, with an eval set and an Agent Engine deployment. |
-| [ce-sample-hr-vacation](https://github.com/Ashwinikumar1/ce-sample-hr-vacation) | Cloud Run + AlloyDB behind an internal load balancer, provisioned with Terraform. |
 
 ### ML, NLP and forecasting
 | Repo | What it is |
