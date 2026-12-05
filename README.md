@@ -1,6 +1,6 @@
-# Hi, I'm Ashwini Kumar 👋
+# Ashwini Kumar
 
-**Solution Acceleration Architect @ Google Cloud** · I design and build production-grade **AI agents** on Google Cloud: multi-agent systems, real-time voice agents and enterprise integrations with **Gemini**, the **Agent Development Kit (ADK)**, **A2A** and **MCP**.
+Solution Acceleration Architect at Google Cloud. I build AI agents that run in production: voice agents wired into contact centres, multi-agent research systems, and agents that sit on top of enterprise systems like Oracle HCM and Genesys. Most of my work is on Gemini, the Agent Development Kit (ADK), A2A and MCP.
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
@@ -9,66 +9,40 @@
 ![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
 
----
+## Writing
 
-## ✍️ Google Cloud Blog posts
+I write about agent engineering on the Google Cloud Blog:
 
-| Post | Topic | Code |
-|---|---|---|
-| [Build a real-time voice agent with Gemini & ADK](https://cloud.google.com/blog/products/ai-machine-learning/build-a-real-time-voice-agent-with-gemini-adk) | Low-latency bidirectional voice agents with Gemini Live, Google Search & Maps MCP | [NavigoAI_Voice_Agent_ADk](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) |
-| [Build a deep research agent with Google ADK](https://cloud.google.com/blog/products/ai-machine-learning/build-a-deep-research-agent-with-google-adk) | Hierarchical multi-agent lead-generation & research | [leadGenerationAgentADK](https://github.com/Ashwinikumar1/leadGenerationAgentADK) |
-| [Unlock AI agent collaboration: convert ADK agents for A2A](https://cloud.google.com/blog/products/ai-machine-learning/unlock-ai-agent-collaboration-convert-adk-agents-for-a2a) | Exposing ADK + MCP agents over the Agent2Agent protocol | [A2A-MCP-ADK-Integration](https://github.com/Ashwinikumar1/A2A-MCP-ADK-Integration) |
-| [Build multi-agentic systems using Google ADK](https://cloud.google.com/blog/products/ai-machine-learning/build-multi-agentic-systems-using-google-adk) | Sequential, parallel, dispatcher & self-critic agent patterns | [google-adk-workflows](https://github.com/Ashwinikumar1/google-adk-workflows) |
-
----
-
-## 🚀 Featured projects
-
-### 🎙️ Voice AI
-| Project | What it does | Stack |
-|---|---|---|
-| [**adk-voice-agent-genesys**](https://github.com/Ashwinikumar1/adk-voice-agent-genesys) | Real-time contact-centre voice agent: Genesys Cloud AudioHook connector → ADK + Gemini Live, deployable on Cloud Run. Includes a deep-dive [blog](https://github.com/Ashwinikumar1/adk-voice-agent-genesys/blob/main/docs/BLOG.md). | ADK · Gemini Live · Genesys · Cloud Run |
-| [**NavigoAI_Voice_Agent_ADk**](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) | Voice travel assistant with Google Search grounding and Google Maps MCP tools | ADK · Gemini native audio · MCP |
-
-### 🤖 Multi-agent systems
-| Project | What it does | Stack |
-|---|---|---|
-| [**adk-recruiting-agent-oracle-hcm**](https://github.com/Ashwinikumar1/adk-recruiting-agent-oracle-hcm) | Recruiting copilot: resume/JD extraction, candidate ranking, pre-screening & reference emails, Oracle Recruiting Cloud integration; deploys to Vertex AI Agent Engine | ADK · Gemini · Oracle HCM · Agent Engine |
-| [**adk-food-research-agent**](https://github.com/Ashwinikumar1/adk-food-research-agent) | Deep-research agent for food & beverage market research: plan → research → critique loop with citations | ADK · Gemini · Google Search |
-| [**A2A-MCP-ADK-Integration**](https://github.com/Ashwinikumar1/A2A-MCP-ADK-Integration) | ADK agent with Firecrawl MCP tools served over A2A, plus an orchestrator that discovers and calls it | ADK · A2A · MCP |
-| [**leadGenerationAgentADK**](https://github.com/Ashwinikumar1/leadGenerationAgentADK) | Hierarchical lead-generation research agent (co-authored) | ADK · Gemini |
-| [**google-adk-workflows**](https://github.com/Ashwinikumar1/google-adk-workflows) | Reference implementations of ADK workflow patterns (co-authored) | ADK · Gemini |
-| [**cymbal-navigation-agent**](https://github.com/Ashwinikumar1/cymbal-navigation-agent) | Travel & event planner agent with Maps Places/Directions, evals and deployment | ADK · Maps API |
-| [**Scaler**](https://github.com/Ashwinikumar1/Scaler) | Teaching repo: from LLM limits to tool use, manager, parallel & self-critic agent patterns | ADK · Gemini |
-
-### ☁️ Cloud architecture
-| Project | What it does | Stack |
-|---|---|---|
-| [**ce-sample-hr-vacation**](https://github.com/Ashwinikumar1/ce-sample-hr-vacation) | Interactive architecture lab: Node app on Cloud Run + AlloyDB behind internal load balancing, provisioned with Terraform | Cloud Run · AlloyDB · Terraform |
-
-### 📊 Data science & ML
-| Project | What it does |
+| Post | Code |
 |---|---|
-| [**Time_Series_Darts**](https://github.com/Ashwinikumar1/Time_Series_Darts) | Benchmarking forecasting models (Prophet, ARIMA, N-BEATS, TCN) with Darts and W&B sweeps |
-| [**NLP-DL**](https://github.com/Ashwinikumar1/NLP-DL) | NLP and deep-learning notebooks: classification, embeddings, sequence models |
-| [**Data_Science_Training**](https://github.com/Ashwinikumar1/Data_Science_Training) | 12-session data science & ML training curriculum |
-| [**Leet-Code-Solutions**](https://github.com/Ashwinikumar1/Leet-Code-Solutions) | Annotated Python solutions to LeetCode problems |
+| [Build a real-time voice agent with Gemini & ADK](https://cloud.google.com/blog/products/ai-machine-learning/build-a-real-time-voice-agent-with-gemini-adk) | [NavigoAI_Voice_Agent_ADk](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) |
+| [Build a deep research agent with Google ADK](https://cloud.google.com/blog/products/ai-machine-learning/build-a-deep-research-agent-with-google-adk) | [leadGenerationAgentADK](https://github.com/Ashwinikumar1/leadGenerationAgentADK) |
+| [Unlock AI agent collaboration: convert ADK agents for A2A](https://cloud.google.com/blog/products/ai-machine-learning/unlock-ai-agent-collaboration-convert-adk-agents-for-a2a) | [A2A-MCP-ADK-Integration](https://github.com/Ashwinikumar1/A2A-MCP-ADK-Integration) |
+| [Build multi-agentic systems using Google ADK](https://cloud.google.com/blog/products/ai-machine-learning/build-multi-agentic-systems-using-google-adk) | [google-adk-workflows](https://github.com/Ashwinikumar1/google-adk-workflows) |
 
----
+## Projects
 
-## 🧰 Toolbox
+**Voice**
+- [adk-voice-agent-genesys](https://github.com/Ashwinikumar1/adk-voice-agent-genesys): a contact-centre voice agent. Genesys Cloud streams call audio over AudioHook to an adapter on Cloud Run, which bridges it to an ADK agent on Gemini Live. There's a [write-up](https://github.com/Ashwinikumar1/adk-voice-agent-genesys/blob/main/docs/BLOG.md) on the adapter design, barge-in and latency.
+- [NavigoAI_Voice_Agent_ADk](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk): a voice travel assistant using Gemini native audio, Google Search grounding and the Google Maps MCP server.
 
-**AI / Agents:** Gemini · Vertex AI · Agent Development Kit · Agent Engine · A2A · MCP · Gemini Live API
-**Cloud:** Cloud Run · GKE · BigQuery · Cloud Storage · Firestore · Secret Manager · Cloud Build · Terraform
-**ML / Data:** Python · PyTorch · TensorFlow · scikit-learn · Darts · Pandas · SQL
-**Integrations:** Genesys Cloud · Oracle HCM · Microsoft Entra / Graph
+**Agents for enterprise workflows**
+- [adk-recruiting-agent-oracle-hcm](https://github.com/Ashwinikumar1/adk-recruiting-agent-oracle-hcm): a recruiting copilot on Oracle Recruiting Cloud. It ranks resumes against a requisition, drafts pre-screening and reference emails, and creates candidates. Deploys to Vertex AI Agent Engine.
+- [adk-food-research-agent](https://github.com/Ashwinikumar1/adk-food-research-agent): a plan → research → critique loop for food and beverage product research, with cited sources from the web, Google Scholar and patents.
+- [A2A-MCP-ADK-Integration](https://github.com/Ashwinikumar1/A2A-MCP-ADK-Integration): an ADK agent with Firecrawl MCP tools exposed over A2A, plus an orchestrator that discovers and calls it.
+- [cymbal-navigation-agent](https://github.com/Ashwinikumar1/cymbal-navigation-agent): a travel and event planner on Maps Places and Directions, with an eval set and an Agent Engine deployment.
 
----
+**Patterns and teaching**
+- [google-adk-workflows](https://github.com/Ashwinikumar1/google-adk-workflows) and [leadGenerationAgentADK](https://github.com/Ashwinikumar1/leadGenerationAgentADK): sequential, parallel, dispatcher and self-critic patterns, plus a hierarchical research agent. Co-authored with Neeraj Agrawal.
+- [Scaler](https://github.com/Ashwinikumar1/Scaler): the material I use to teach agents, starting from what an LLM can't do alone and working up to multi-agent patterns.
+- [ce-sample-hr-vacation](https://github.com/Ashwinikumar1/ce-sample-hr-vacation): a Cloud Run + AlloyDB app behind an internal load balancer, all in Terraform.
 
-## 🧭 How I build agents for production
+**Data science and ML**
+- [Time_Series_Darts](https://github.com/Ashwinikumar1/Time_Series_Darts): benchmarking Prophet, ARIMA, N-BEATS and TCN forecasters with Darts and W&B sweeps.
+- [NLP-DL](https://github.com/Ashwinikumar1/NLP-DL): NLP and deep learning experiments, from word2vec recommenders to seq2seq translation in PyTorch.
+- [Data_Science_Training](https://github.com/Ashwinikumar1/Data_Science_Training): a 12-session data science course I ran.
+- [Leet-Code-Solutions](https://github.com/Ashwinikumar1/Leet-Code-Solutions): annotated solutions.
 
-Every featured repo includes:
-- a **Google Cloud architecture diagram**
-- a **step-by-step build log**
-- a **security** section (secrets handling, IAM, guardrails)
-- a **path to production** (deployment, evaluation, observability, CI/CD)
+## Stack
+
+Gemini, Vertex AI, ADK, Agent Engine, A2A, MCP, Gemini Live · Cloud Run, GKE, BigQuery, Cloud Storage, Firestore, Secret Manager, Cloud Build, Terraform · Python, PyTorch, TensorFlow, scikit-learn, pandas · Genesys Cloud, Oracle HCM, Microsoft Entra
