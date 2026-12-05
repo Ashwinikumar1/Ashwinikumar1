@@ -55,11 +55,11 @@ Four posts on the Google Cloud Blog, each with code:
 ### Agents for industry
 | Repo | Industry | What it is |
 |---|---|---|
-| [adk-healthcare-prior-auth-agent](https://github.com/Ashwinikumar1/adk-healthcare-prior-auth-agent) | Healthcare | Prior-authorization agent: checks a request against payer policy criteria, masks PHI before model calls, routes denials to clinician review, writes an audit trail. |
-| [adk-insurance-claims-agent](https://github.com/Ashwinikumar1/adk-insurance-claims-agent) | Insurance | Claims agent: first-notice-of-loss intake, multimodal damage assessment, fraud-signal scoring and handoff to a human adjuster. |
-| [adk-retail-location-intelligence](https://github.com/Ashwinikumar1/adk-retail-location-intelligence) | Retail | Site-selection agent: scores candidate locations on demographics, footfall and competitor density with explainable weights. |
-| [adk-recruiting-agent-oracle-hcm](https://github.com/Ashwinikumar1/adk-recruiting-agent-oracle-hcm) | HR | Recruiting copilot on Oracle Recruiting Cloud: ranks resumes against a requisition, drafts pre-screening and reference emails, creates candidates. Deploys to Agent Engine. |
-| [adk-food-research-agent](https://github.com/Ashwinikumar1/adk-food-research-agent) | FMCG R&D | Plan → research → critique loop over web, Google Scholar and patents, with cited sources. |
+| [prior-authorization-agent](https://github.com/Ashwinikumar1/prior-authorization-agent) | Healthcare | Prior-authorization agent: checks a request against payer policy criteria, masks PHI before model calls, routes denials to clinician review, writes an audit trail. |
+| [insurance-claims-agent](https://github.com/Ashwinikumar1/insurance-claims-agent) | Insurance | Claims agent: first-notice-of-loss intake, multimodal damage assessment, fraud-signal scoring and handoff to a human adjuster. |
+| [retail-site-selection-agent](https://github.com/Ashwinikumar1/retail-site-selection-agent) | Retail | Site-selection agent: scores candidate locations on demographics, footfall and competitor density with explainable weights. |
+| [recruiting-copilot-oracle-hcm](https://github.com/Ashwinikumar1/recruiting-copilot-oracle-hcm) | HR | Recruiting copilot on Oracle Recruiting Cloud: ranks resumes against a requisition, drafts pre-screening and reference emails, creates candidates. Deploys to Agent Engine. |
+| [food-research-agent](https://github.com/Ashwinikumar1/food-research-agent) | FMCG R&D | Plan → research → critique loop over web, Google Scholar and patents, with cited sources. |
 
 ### Agent architecture and protocols
 | Repo | What it is |
